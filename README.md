@@ -1,32 +1,56 @@
 # Toolkit for Hospitality
 
-Practical AI tools for hotel finance and operations teams. Copy, paste, adapt.
+AI assistants for hotel teams. One link, any AI tool.
 
 Built by Xiangrui CHEN, hospitality finance × AI. Companion to the LinkedIn series **You might still be using AI wrong in 2027** (#UsingAIRight2027).
+
+## Get started in one step
+
+Copy this link and paste it into your AI (Claude, ChatGPT, Gemini or Copilot) with the words "Set me up with this toolkit":
+
+```
+https://github.com/reighly-cant-frontflip/Toolkit-for-hospitality/blob/main/START-HERE.md
+```
+
+Your AI interviews you, writes its own job description, tells you where to save it in your tool, and offers its first tasks.
+
+If your AI can't open links, open [START-HERE.md](START-HERE.md) yourself and paste its content into the chat.
 
 ## The idea
 
 Give AI the work that is repetitive and low in marginal value. Keep the work that needs judgment, review and a signature.
 
-## Tools
+| | |
+| --- | --- |
+| **AI does** | Research, first drafts, data preparation, templates, formatting |
+| **You check** | Facts, figures, sources, brand compliance |
+| **You decide** | What it means, what goes out, anything that commits money or people |
 
-| # | Tool | What it does | Status |
-| --- | --- | --- | --- |
-| 01 | [Onboard your AI](01-onboard-your-ai/) | A prompt you paste into any AI. It interviews you, writes its own job description, then suggests three first-week tasks. | Available |
-| 02 | Hotel report design | Brand-compliant owner reports and slides for major hotel groups. | Coming with EP2 |
+## What's inside
 
-## How to use
+| Folder | What it is | Status |
+| --- | --- | --- |
+| [START-HERE.md](START-HERE.md) | The entry point your AI reads to set itself up | Available |
+| [00-onboarding](00-onboarding/) | The onboarding interview on its own, to copy into any AI | Available |
+| [general-assistant](general-assistant/) | A Hospitality General Assistant, not yet assigned to a department | Beta |
+| └ [brand-ppt-template](general-assistant/skills/brand-ppt-template/SKILL.md) | First skill: a reusable presentation template in your brand | Beta |
+| [departments](departments/) | One assistant per hotel department, aligned with USALI | Coming |
 
-1. Open a tool's folder.
-2. Copy the prompt into Claude, ChatGPT, Copilot or Gemini.
-3. Follow the steps. Review the output the way a manager reviews a junior's work.
+**Companion library:** [hotel-brand-claude-design](https://github.com/reighly-cant-frontflip/hotel-brand-claude-design), report styles and templates for hotel groups, for use with Claude Design.
 
-Follow your company's AI policy. Do not paste confidential, personal or client data into a tool your company has not approved.
+## Before you start
+
+Follow your company's AI policy. Do not paste confidential, personal, guest or client data into a tool your company has not approved. Review every output before it leaves your desk.
+
+## Status labels
+
+- **Beta:** usable, written by the author, not yet reviewed.
+- **Reviewed:** checked against real practice.
 
 ## Feedback
 
-Open an issue, or comment on the LinkedIn series. Suggestions from hotel finance and operations people are welcome.
+Open an issue, or comment on the LinkedIn series. Hotel finance and operations people are especially welcome.
 
 ## License
 
-Content is shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): free to use and adapt, with credit.
+[CC BY 4.0](LICENSE): free to use and adapt, with credit.

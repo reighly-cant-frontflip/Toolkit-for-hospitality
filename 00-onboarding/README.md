@@ -1,7 +1,9 @@
 # Onboard your AI like a new hire
 
-Part of the series **You Might Still Be Using AI Wrong in 2027**, EP1/5: Context.
+Part of [Toolkit for Hospitality](../README.md) and the series **You might still be using AI wrong in 2027**, EP1/5: Context.
 Author: Xiangrui CHEN, hospitality finance × AI.
+
+**Shortcut:** to set up the full Hospitality General Assistant in one go, give your AI the link to [START-HERE.md](../START-HERE.md) instead. This page is the onboarding interview on its own.
 
 ## How to use this
 
