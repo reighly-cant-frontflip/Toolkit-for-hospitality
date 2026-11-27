@@ -36,7 +36,7 @@ Give AI the work that is repetitive and low in marginal value. Keep the work tha
 | └ [brand-ppt-template](general-assistant/skills/brand-ppt-template/SKILL.md) | First skill: a reusable presentation template in your brand | Beta |
 | [departments](departments/) | One assistant per hotel department, aligned with USALI | Coming |
 
-**Companion library:** [hotel-brand-claude-design](https://github.com/reighly-cant-frontflip/hotel-brand-claude-design), report styles and templates for hotel groups, for use with Claude Design.
+**Companion library:** [hotel-ppt-designer](https://github.com/reighly-cant-frontflip/hotel-ppt-designer), unofficial hotel-group styles (Accor, IHG, Marriott) and report templates (owner monthly report, budget review, GM update, project progress) for building PowerPoint decks with Claude, other AI chats or PowerPoint.
 
 ## Before you start
 

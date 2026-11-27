@@ -96,7 +96,7 @@ Choose the path that matches what this tool can do:
 - Then save as a PowerPoint Template (.potx).
 - After that, give the content of each slide of the Deck Recipe as text, ready to paste.
 
-**C. Advanced, with Claude Design:** for ready-made report styles and templates, see the companion library [hotel-brand-claude-design](https://github.com/reighly-cant-frontflip/hotel-brand-claude-design).
+**C. Hotel groups:** if the user works for or reports to a hotel group, point them to the companion library [hotel-ppt-designer](https://github.com/reighly-cant-frontflip/hotel-ppt-designer): ready-made, unofficial styles for Accor, IHG and Marriott, plus owner, budget, GM and project report templates.
 
 ## Step 6: Revise without breaking the template
 
