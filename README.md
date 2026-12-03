@@ -18,13 +18,7 @@ If your AI can't open links, open [START-HERE.md](START-HERE.md) yourself and pa
 
 ## The idea
 
-Give AI the work that is repetitive and low in marginal value. Keep the work that needs judgment, review and a signature.
-
-| | |
-| --- | --- |
-| **AI does** | Research, first drafts, data preparation, templates, formatting |
-| **You check** | Facts, figures, sources, brand compliance |
-| **You decide** | What it means, what goes out, anything that commits money or people |
+Give AI the work that is repetitive and low in marginal value. Keep the work that needs judgment, review and a signature. Who does what is set out in the [foundation](general-assistant/foundation.md#6-how-the-assistant-works-in-a-hotel).
 
 ## What's inside
 
@@ -32,6 +26,7 @@ Give AI the work that is repetitive and low in marginal value. Keep the work tha
 | --- | --- | --- |
 | [START-HERE.md](START-HERE.md) | The entry point your AI reads to set itself up | Available |
 | [00-onboarding](00-onboarding/) | The onboarding interview on its own, to copy into any AI | Available |
+| [foundation.md](general-assistant/foundation.md) | The hotel rules every assistant reads first: structure (USALI 12th edition), guest journey, daily rhythm, shared KPIs, red lines | Beta |
 | [general-assistant](general-assistant/) | A Hospitality General Assistant, not yet assigned to a department | Beta |
 | └ [brand-ppt-template](general-assistant/skills/brand-ppt-template/SKILL.md) | First skill: a reusable presentation template in your brand | Beta |
 | [departments](departments/) | One assistant per hotel department, aligned with USALI | Coming |

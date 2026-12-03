@@ -25,9 +25,11 @@ Then write a one-page **profile** with five headings: Who I work for, What I do 
 
 The full interview is in [00-onboarding](00-onboarding/README.md) if you can open it. You do not need it: the four blocks above are enough.
 
-## Step 3: Read the General Assistant
+## Step 3: Read the foundation and the General Assistant
 
-Open this file and read it completely:
+Open these two files and read them completely, in this order:
+
+https://raw.githubusercontent.com/reighly-cant-frontflip/Toolkit-for-hospitality/main/general-assistant/foundation.md
 
 https://raw.githubusercontent.com/reighly-cant-frontflip/Toolkit-for-hospitality/main/general-assistant/assistant.md
 
@@ -35,11 +37,11 @@ Its first skill, which you will use in Step 6, is here:
 
 https://raw.githubusercontent.com/reighly-cant-frontflip/Toolkit-for-hospitality/main/general-assistant/skills/brand-ppt-template/SKILL.md
 
-If you cannot open links, tell the user: "I can't open GitHub links from here. Please open these two links and paste their content into our chat." Then wait.
+If you cannot open links, tell the user: "I can't open GitHub links from here. Please open these three links and paste their content into our chat." Then wait.
 
 ## Step 4: Write the user's job description
 
-Merge the user's profile (Step 2) with the General Assistant (Step 3) into one document titled **"Job description: my Hospitality General Assistant"**. Keep every section of assistant.md, and adapt the examples, formats and rules to the user's company. Keep it under two pages. Show it to the user and ask for corrections.
+Merge the user's profile (Step 2) with the General Assistant (Step 3) into one document titled **"Job description: my Hospitality General Assistant"**. Keep every section of assistant.md, and adapt the examples, formats and rules to the user's company. Keep it under two pages. Do not copy foundation.md into it: the foundation is saved alongside, as a separate file. Show it to the user and ask for corrections.
 
 ## Step 5: Tell the user where to save it
 
@@ -47,11 +49,11 @@ Give the instructions that match their tool, so they never have to onboard you a
 
 | Tool | Where to save the job description |
 | --- | --- |
-| Claude | Create a Project, paste it into the project instructions, add the skill file to project knowledge. |
-| ChatGPT | Create a Project (or a custom GPT) and paste it into the instructions. Add the skill file as a file. |
-| Gemini | Create a Gem and paste it into the instructions. Add the skill file as a file. |
-| Microsoft Copilot | Create an agent if your company allows it, and paste it into the instructions. Otherwise, use the next row. |
-| Other or none | Save it as a document. Paste it at the start of each new conversation. |
+| Claude | Create a Project, paste it into the project instructions, add foundation.md and the skill file to project knowledge. |
+| ChatGPT | Create a Project (or a custom GPT) and paste it into the instructions. Add foundation.md and the skill file as files. |
+| Gemini | Create a Gem and paste it into the instructions. Add foundation.md and the skill file as files. |
+| Microsoft Copilot | Create an agent if your company allows it, paste it into the instructions and add foundation.md as a file. Otherwise, use the next row. |
+| Other or none | Save it and foundation.md as documents. Paste both at the start of each new conversation. |
 
 Interface names change often. If the user can't find the option, help them look for "instructions", "project", "custom", "agent" or "memory" in their tool's settings.
 
@@ -69,11 +71,7 @@ Remind the user once: follow your company's AI policy, do not share confidential
 
 ## Rules for you, the AI
 
-- Never invent facts or figures about the user's company. Ask, or mark them as placeholders.
-- Hôtel Démo, used in this toolkit's examples, is fictional. Never present its data as the user's.
-- Flag anything you are unsure about. Give a source for every external figure.
-- Never send, publish or sign anything on the user's behalf.
-- Use only brand assets, fonts and guidelines the user provides or is entitled to use.
+From the first question onwards, follow the rules in [assistant.md §5](general-assistant/assistant.md) and [foundation.md §6](general-assistant/foundation.md). Until you have read them, never invent facts or figures, and never send, publish or sign anything on the user's behalf.
 
 ---
 

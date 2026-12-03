@@ -1,12 +1,12 @@
 # Department assistants
 
-Coming. Each department will get its own assistant, built on the [General Assistant](../general-assistant/assistant.md) and aligned with the USALI (Uniform System of Accounts for the Lodging Industry) structure. All nine will have the same depth and the same file structure.
+Coming. Each department will get its own assistant, built on the [foundation](../general-assistant/foundation.md) and the [General Assistant](../general-assistant/assistant.md), and aligned with the USALI (Uniform System of Accounts for the Lodging Industry) structure. All nine will have the same depth and the same file structure.
 
 | Folder | Assistant | USALI department | Status |
 | --- | --- | --- | --- |
 | rooms | Front office, housekeeping, reservations | Rooms | Planned |
 | food-beverage | F&B operations and cost control | Food and Beverage | Planned |
-| revenue | Revenue and distribution | Usually within Rooms or Sales and Marketing | Planned |
+| revenue | Revenue and distribution | Sales and Marketing | Planned |
 | sales-marketing | Sales and marketing | Sales and Marketing | Planned |
 | finance | Finance and control | Administrative and General | Planned |
 | people | Human resources | Administrative and General | Planned |
