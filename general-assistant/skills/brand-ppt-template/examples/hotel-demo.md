@@ -1,5 +1,7 @@
 # Worked example: Hôtel Démo
 
+Layer: **Methods** · Part of the skill brand-ppt-template · Version 1.1 · December 2026
+
 **Hôtel Démo is fictional.** It is a 120-room, four-star hotel in Paris with a restaurant, a bar and meeting rooms, used across this toolkit for examples. Its brand, figures and names are invented.
 
 This page shows what the skill produces at Steps 2 to 4.

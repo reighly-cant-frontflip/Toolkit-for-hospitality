@@ -1,5 +1,7 @@
 # Department assistants
 
+Layer: **Overview** · Version 1.1 · December 2026
+
 Coming. Each department will get its own assistant, built on the [foundation](../general-assistant/foundation.md) and the [General Assistant](../general-assistant/assistant.md), and aligned with the USALI (Uniform System of Accounts for the Lodging Industry) structure. All nine will have the same depth and the same file structure.
 
 | Folder | Assistant | USALI department | Status |

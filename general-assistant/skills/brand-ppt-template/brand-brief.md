@@ -1,5 +1,7 @@
 # Brand brief: interview when there are no guidelines
 
+Layer: **Methods** · Part of the skill brand-ppt-template · Version 1.1 · December 2026
+
 Use this when the user has no brand guidelines or template to share. Ask in three short blocks and wait for answers. If they don't know, propose a sensible default and mark it [PROPOSED].
 
 ## Block 1: Identity

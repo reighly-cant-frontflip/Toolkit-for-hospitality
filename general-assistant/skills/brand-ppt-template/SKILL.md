@@ -5,7 +5,9 @@ description: Build a reusable PowerPoint template that follows a company or hote
 
 # Skill: Brand presentation template
 
-Status: **Beta** · Part of the [Hospitality General Assistant](../../assistant.md)
+Layer: **Methods** · Status: **Beta** · Version 1.1 · December 2026 · Part of the Hospitality General Assistant ([Toolkit for Hospitality](https://github.com/reighly-cant-frontflip/Toolkit-for-hospitality))
+
+This skill works on its own. Its folder holds three files: SKILL.md (this file), brand-brief.md and examples/hotel-demo.md.
 
 **Goal:** a presentation template the user can reuse for months. It follows their brand, uses a slide structure they chose, and stays the same from one version to the next unless they approve a change.
 

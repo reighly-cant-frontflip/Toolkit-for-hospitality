@@ -1,5 +1,7 @@
 # Toolkit for Hospitality
 
+Layer: **Overview** · Version 1.1 · December 2026
+
 AI assistants for hotel teams. One link, any AI tool.
 
 Built by Xiangrui CHEN, hospitality finance × AI. Companion to the LinkedIn series **You might still be using AI wrong in 2027** (#UsingAIRight2027).
@@ -12,7 +14,7 @@ Copy this link and paste it into your AI (Claude, ChatGPT, Gemini or Copilot) wi
 https://github.com/reighly-cant-frontflip/Toolkit-for-hospitality/blob/main/START-HERE.md
 ```
 
-Your AI interviews you, writes its own job description, tells you where to save it in your tool, and offers its first tasks.
+Your AI interviews you, writes its own job description, walks you through installing its harness in your tool, checks that everything works, and offers its first tasks. The full five-layer setup is available for Claude; ChatGPT, Gemini and Copilot get a lighter version for now.
 
 If your AI can't open links, open [START-HERE.md](START-HERE.md) yourself and paste its content into the chat.
 
@@ -20,16 +22,11 @@ If your AI can't open links, open [START-HERE.md](START-HERE.md) yourself and pa
 
 Give AI the work that is repetitive and low in marginal value. Keep the work that needs judgment, review and a signature. Who does what is set out in the [foundation](general-assistant/foundation.md#6-how-the-assistant-works-in-a-hotel).
 
-## What's inside
+## LLM + harness
 
-| Folder | What it is | Status |
-| --- | --- | --- |
-| [START-HERE.md](START-HERE.md) | The entry point your AI reads to set itself up | Available |
-| [00-onboarding](00-onboarding/) | The onboarding interview on its own, to copy into any AI | Available |
-| [foundation.md](general-assistant/foundation.md) | The hotel rules every assistant reads first: structure (USALI 12th edition), guest journey, daily rhythm, shared KPIs, red lines | Beta |
-| [general-assistant](general-assistant/) | A Hospitality General Assistant, not yet assigned to a department | Beta |
-| └ [brand-ppt-template](general-assistant/skills/brand-ppt-template/SKILL.md) | First skill: a reusable presentation template in your brand | Beta |
-| [departments](departments/) | One assistant per hotel department, aligned with USALI | Coming |
+An AI model on its own is a capable new graduate who knows nothing about your hotel. What makes it your assistant is the **harness** around it, in five layers: instructions, knowledge, methods, tools and runtime.
+
+What each layer is, which file belongs to which layer, and what each AI tool supports: see **[harness.md](harness.md)**, the index of this toolkit.
 
 **Companion library:** [hotel-ppt-designer](https://github.com/reighly-cant-frontflip/hotel-ppt-designer), unofficial hotel-group styles (Accor, IHG, Marriott) and report templates (owner monthly report, budget review, GM update, project progress) for building PowerPoint decks with Claude, other AI chats or PowerPoint.
 
