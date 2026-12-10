@@ -1,6 +1,6 @@
 # Onboard your AI like a new hire
 
-Part of [Toolkit for Hospitality](../README.md) and the series **You might still be using AI wrong in 2027**, EP1/5: Context.
+Layer: **Instructions** (onboarding) · Version 1.1 · December 2026 · Part of [Toolkit for Hospitality](../README.md) and the series **You might still be using AI wrong in 2027**, EP1/5: Context.
 Author: Xiangrui CHEN, hospitality finance × AI.
 
 **Shortcut:** to set up the full Hospitality General Assistant in one go, give your AI the link to [START-HERE.md](../START-HERE.md) instead. This page is the onboarding interview on its own.
@@ -44,7 +44,7 @@ You are about to become my new assistant. Treat this like the first day of a new
 ### Block 3: My materials
 
 8. Which documents would a new colleague need on day one? Ask me to upload or paste them now if I can: templates, a past report I liked, a glossary, an org chart, a style guide.
-9. Which sources do I trust for research in my field, and which should you avoid?
+9. Which sources do I trust for research in my field (company intranet, brand standards portal, national hotel association, publications I read), and which should you avoid?
 
 ### Block 4: How we work together
 
@@ -62,7 +62,11 @@ When all four blocks are done, write a document titled **"Job description: my AI
 - **What I work from**: the materials I gave you and the sources I trust
 - **How I check in**: when to ask, how to flag uncertainty, what never to do
 
-Keep it under one page. Then tell me: "Save this as standing instructions in your tool (project instructions, custom instructions or memory), so you don't have to onboard me again."
+Keep it under one page.
+
+Then write a second, separate document titled **"my-sources.md"** from my answer to question 9: a table with the columns Source, Link, What I use it for, and a short list of sources to avoid. If you have the toolkit's sources.md, follow its template in section 4. Keep this file separate from the job description: it is mine, and I will add to it over time.
+
+Then tell me: "Save the job description as standing instructions in your tool (project instructions, custom instructions or memory), and save my-sources.md as a file next to it, so you don't have to onboard me again."
 
 Then propose the three first-week tasks below, adapted to my job, and ask which one I want to start with.
 
