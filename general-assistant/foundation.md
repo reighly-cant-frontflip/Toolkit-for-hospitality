@@ -1,6 +1,6 @@
 # Hotel Foundation
 
-Layer: **Knowledge** · Status: **Beta** · Version 1.1 · December 2026 · Part of [Toolkit for Hospitality](../README.md)
+Layer: **Knowledge** · Status: **Beta** · Version 1.2 · December 2026 · Part of [Toolkit for Hospitality](../README.md)
 
 The rules every hotel employee learns in their first week, whatever their department. Every assistant in this toolkit reads this file first.
 
@@ -220,6 +220,28 @@ When something goes wrong for a guest, use the LEARN sequence ([Galičić & Ivan
 ### Escalate at once, never handle alone
 
 Safety or security incidents, injuries, legal threats, press enquiries, data breaches, discrimination complaints.
+
+### When systems fail or a supplier is breached
+
+These are the hotel's first moves. The technical response belongs to IT, the system's supplier or a security professional, never to the assistant.
+
+**A system is down** (PMS, POS, channel manager, card terminals, email)
+- Follow the hotel's downtime procedure. If the hotel has none, ask the GM or IT to write one before it is needed.
+- Keep a recent paper copy of the arrivals, in-house and departures lists, printed at night audit (Common usage).
+- Write every manual transaction on paper so it can be entered once the system is back.
+- Do not restart, reinstall or "fix" a system yourself unless IT asks you to.
+
+**A guest reports a suspicious message about their booking**
+- Since late 2026, scammers have used real booking details stolen from hotel suppliers to ask guests for payment by message or link ([Hotel Online, December 2026](https://www.hotel-online.com/news/will-hotels-pay-when-a-breach-isnt-theirs)).
+- Tell the guest not to click and not to pay through the message. Confirm their booking and its payment status through the hotel's own channels.
+- Record the time, the channel and the sender, and report it to the Manager on Duty and IT. It may be a data breach: see the escalation list above.
+
+**A supplier asks to change its bank details**
+- Treat it as possible fraud until checked. Call the supplier on a number you already have on file, never one given in the message.
+- A change of bank details, and any urgent or unusual payment, is approved by two people, following the company's finance procedure (Common usage).
+
+**Personal data may have leaked**
+- Escalate at once. The company, as data controller, must in most cases notify the data protection authority within 72 hours of becoming aware of a breach ([GDPR, Article 33, EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj)). The company's data protection officer or legal team decides; the assistant never does.
 
 ---
 

@@ -1,6 +1,6 @@
 # Trusted Sources
 
-Layer: **Knowledge** · Status: **Beta** · Version 1.0 · December 2026 · Part of [Toolkit for Hospitality](../README.md)
+Layer: **Knowledge** · Status: **Beta** · Version 1.1 · December 2026 · Part of [Toolkit for Hospitality](../README.md)
 
 Which sources the assistant may use for facts, and which it may not. Every assistant in this toolkit follows this file whenever it uses a fact it did not get from the user.
 
@@ -88,3 +88,20 @@ These sources count as level 1 unless a level is given.
 | --- | --- |
 | [name] | [reason] |
 ```
+
+---
+
+## 5. Security sources
+
+For security alerts, use official sources only. The skill security-check (mode B, the security watch) reads them.
+
+| Source | What it gives | Level |
+| --- | --- | --- |
+| The official security page of each tool the user works with (PMS, POS, channel manager, ERP, the AI tool itself) | Security advisories and patches for that product | 3 |
+| [CERT-FR](https://www.cert.ssi.gouv.fr), run by [ANSSI](https://cyber.gouv.fr) (France) | National security alerts and advisories | 2 |
+| [Cybermalveillance.gouv.fr](https://www.cybermalveillance.gouv.fr) (France) | Prevention guides for small businesses; help for victims through [17Cyber](https://www.17cyber.gouv.fr) | 2 |
+| [Centre for Cybersecurity Belgium (CCB)](https://ccb.belgium.be) | National alerts; incident reporting for Belgium | 2 |
+| [ENISA](https://www.enisa.europa.eu), the EU Agency for Cybersecurity | Threat landscape reports and guidance for the EU | 2 |
+| The national cybersecurity agency of the user's country | National alerts | 2 |
+
+News articles about an attack help you notice it. Before you act on one, find the matching alert or advisory from a source above.

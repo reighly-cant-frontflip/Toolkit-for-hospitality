@@ -1,6 +1,6 @@
 # Set up your assistant in Claude
 
-Layer: **Setup, all five layers** · Status: **Beta** · Version 1.0 · December 2026 · Part of [Toolkit for Hospitality](../README.md)
+Layer: **Setup, all five layers** · Status: **Beta** · Version 1.1 · December 2026 · Part of [Toolkit for Hospitality](../README.md)
 
 This page builds the full harness in Claude: instructions, knowledge, methods, tools and runtime. What each layer means is explained in [harness.md](../harness.md).
 
@@ -80,24 +80,28 @@ Help: [Create and manage projects](https://support.claude.com/en/articles/951917
 **The user does first:**
 1. Open **Settings > Capabilities** and switch on **Code execution and file creation** (in newer layouts: **Create and edit files**). Skills need it.
 
-**You do: package the skill.**
-1. Read each file of the skill folder:
-   - https://raw.githubusercontent.com/reighly-cant-frontflip/Toolkit-for-hospitality/main/general-assistant/skills/brand-ppt-template/SKILL.md
-   - https://raw.githubusercontent.com/reighly-cant-frontflip/Toolkit-for-hospitality/main/general-assistant/skills/brand-ppt-template/brand-brief.md
-   - https://raw.githubusercontent.com/reighly-cant-frontflip/Toolkit-for-hospitality/main/general-assistant/skills/brand-ppt-template/examples/hotel-demo.md
-2. Write them into a folder named `brand-ppt-template`, keeping the same structure: SKILL.md and brand-brief.md at the top, hotel-demo.md inside `examples/`.
+**You do: package the two skills.**
+1. Read each file, **only from these official links**. Never package a copy of the toolkit that the user received another way.
+   - brand-ppt-template:
+     - https://raw.githubusercontent.com/reighly-cant-frontflip/Toolkit-for-hospitality/main/general-assistant/skills/brand-ppt-template/SKILL.md
+     - https://raw.githubusercontent.com/reighly-cant-frontflip/Toolkit-for-hospitality/main/general-assistant/skills/brand-ppt-template/brand-brief.md
+     - https://raw.githubusercontent.com/reighly-cant-frontflip/Toolkit-for-hospitality/main/general-assistant/skills/brand-ppt-template/examples/hotel-demo.md
+   - security-check:
+     - https://raw.githubusercontent.com/reighly-cant-frontflip/Toolkit-for-hospitality/main/general-assistant/skills/security-check/SKILL.md
+2. Write each skill into a folder with its name, keeping the same structure: for brand-ppt-template, SKILL.md and brand-brief.md at the top and hotel-demo.md inside `examples/`; for security-check, SKILL.md alone.
 3. **Copy every file word for word.** Do not edit, shorten or translate. Compare the line count of each file with the original.
-4. Zip the folder as `brand-ppt-template.zip` and give it to the user to download.
+4. Zip each folder (`brand-ppt-template.zip`, `security-check.zip`) and give both to the user to download.
 5. If you cannot open the links, ask the user to paste each file, then package them.
 
 **The user does:**
 1. Open **Customize > Skills**.
 2. Click **+**, then **Create skill**, then **Upload a skill**.
-3. Choose `brand-ppt-template.zip`. Check that the skill is switched on.
+3. Choose `brand-ppt-template.zip`, then repeat for `security-check.zip`. Check that both skills are switched on.
+4. Install skills from other people only after a security-check (mode A) of their files.
 
 **Check:** in a new project chat: *"I need a presentation template for my hotel."* Claude should start with Step 1 of the skill, collecting the brand.
 
-**If skills are not available** (company policy, or the setting cannot be switched on): upload the three skill files to project knowledge instead. Section 8 of the job description already tells Claude to read them from there.
+**If skills are not available** (company policy, or the setting cannot be switched on): upload the skill files to project knowledge instead. Section 8 of the job description already tells Claude to read them from there.
 
 Help: [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
@@ -121,7 +125,7 @@ You do: from the profile, suggest only the connectors the user's top tasks need.
 
 The user does:
 1. Open **Customize > Connectors**, click **+** and connect the services you suggested.
-2. For each connector, open **Tool permissions**. Set read-only tools to **Always allow** and write or delete tools to **Needs approval**.
+2. For each connector, open **Tool permissions**. Set read-only tools to **Always allow** and write or delete tools to **Needs approval**. Set any tool that pays, transfers money or changes bank details to **Blocked**.
 3. In a chat, turn connectors on or off from the **+** menu, under **Connectors**.
 
 This setting backs up the rule in the job description: Claude asks before anything that writes, sends, posts, books or deletes.
@@ -151,7 +155,20 @@ Help: [Enable and use web search](https://support.claude.com/en/articles/1068462
 | --- | --- |
 | The user corrects the assistant | After each task, the assistant suggests a one-line addition to the job description. The user pastes it into the project instructions. |
 | The user trusts a new source | The user says "add X to my sources". You give the full updated my-sources.md; the user replaces the file in project knowledge. |
-| The toolkit releases a new version | Compare the "Version" line at the top of each file with the one on GitHub (see the index in [harness.md](../harness.md)). Replace knowledge files. For the skill: delete the old one in Customize > Skills and upload a newly packaged zip. For the instructions: ask Claude to merge the new assistant.md into the current job description, review, then paste. |
+| The toolkit releases a new version | Check [CHANGELOG.md](../CHANGELOG.md) for what changed. Compare the "Version" line at the top of each file with the one on GitHub (see the index in [harness.md](../harness.md)). Replace knowledge files. For the skill: delete the old one in Customize > Skills and upload a newly packaged zip. For the instructions: ask Claude to merge the new assistant.md into the current job description, review, then paste. |
+
+**Stop everything, fast**
+
+If something looks wrong, or the user just wants to pause the assistant's access:
+1. In the chat, open the **+** menu, go to **Connectors** and switch every connector off.
+2. Open **Customize > Connectors**. For each connector, set its tools to **Blocked**, or disconnect it.
+3. Tell IT what happened. The assistant's rules (job description §5, Security) say what to report.
+
+Reconnect only what the next task needs.
+
+**Security watch, once a month**
+
+The user says *"Run my security watch"*. Claude runs the skill security-check, mode B: recent official alerts for the user's tools, a check of what it can see of the setup, six questions about work habits, and a one-page report. Claude never changes its own instructions; it proposes, the user pastes. If the user's plan offers scheduled tasks, they can set the watch to run monthly.
 
 **Team use** (Team and Enterprise): the user can share the project so colleagues use the same instructions and knowledge. Each colleague uploads the skill for themselves, unless an owner provides it to the whole organisation.
 
@@ -163,4 +180,4 @@ Help: [Create and manage projects (memory)](https://support.claude.com/en/articl
 
 ## After the five layers
 
-Go back to [START-HERE](../START-HERE.md), Step 6: run the five checks above again in one go, in a new chat, and show the result as a table (layer, check, ✅ or ❌, what to fix).
+Go back to [START-HERE](../START-HERE.md), Step 6: run the five checks above again in one go, in a new chat, then the security test from Step 6, and show the result as a table (layer, check, ✅ or ❌, what to fix).

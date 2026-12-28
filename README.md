@@ -1,6 +1,6 @@
 # Toolkit for Hospitality
 
-Layer: **Overview** · Version 1.1 · December 2026
+Layer: **Overview** · Version 1.2 · December 2026
 
 AI assistants for hotel teams. One link, any AI tool.
 
@@ -33,6 +33,8 @@ What each layer is, which file belongs to which layer, and what each AI tool sup
 ## Before you start
 
 Follow your company's AI policy. Do not paste confidential, personal, guest or client data into a tool your company has not approved. Review every output before it leaves your desk.
+
+The assistant helps prevent security problems in everyday work; it does not replace your IT team. Read [SECURITY.md](SECURITY.md). What changed in each release: [CHANGELOG.md](CHANGELOG.md).
 
 ## Status labels
 
