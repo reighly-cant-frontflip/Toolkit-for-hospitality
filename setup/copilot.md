@@ -1,6 +1,6 @@
 # Set up your assistant in Microsoft Copilot
 
-Layer: **Setup, layers 1–2 (light)** · Status: **Beta** · Version 1.0 · December 2026 · Part of [Toolkit for Hospitality](../README.md)
+Layer: **Setup, layers 1–2 (light)** · Status: **Beta** · Version 1.1 · December 2026 · Part of [Toolkit for Hospitality](../README.md)
 
 This light version sets up the first two layers of the harness: instructions and knowledge. The full five-layer setup exists for Claude ([claude.md](claude.md)); this page will be completed later. What each layer means is explained in [harness.md](../harness.md).
 
@@ -26,7 +26,7 @@ Files: foundation.md, sources.md, my-sources.md, and the user's own materials (t
 
 | Layer | What to do for now |
 | --- | --- |
-| 3. Methods | Skills are a Claude format. Here, add the skill files (SKILL.md, brand-brief.md, examples/hotel-demo.md) as ordinary files. The assistant can read and follow them, but will not load them on its own: name the skill in your request, for example "use brand-ppt-template". |
+| 3. Methods | Skills are a Claude format. Here, add the skill files as ordinary files: brand-ppt-template (SKILL.md, brand-brief.md, examples/hotel-demo.md) and security-check (SKILL.md, saved as security-check.md). The assistant can read and follow them, but will not load them on its own: name the skill in your request, for example "use brand-ppt-template" or "Run my security watch". |
 | 4. Tools | Use the tool's own web search and file features if your company allows them. The rules in the job description (section 9) still apply: the assistant asks before anything that writes, sends or deletes. |
 | 5. Runtime | Check the tool's memory settings yourself. After each task, paste the assistant's one-line correction into the instructions. |
 

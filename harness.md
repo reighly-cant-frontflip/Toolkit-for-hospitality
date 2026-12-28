@@ -1,6 +1,6 @@
 # The harness: what turns an AI into your assistant
 
-Layer: **Index** · Version 1.0 · December 2026 · Part of [Toolkit for Hospitality](README.md)
+Layer: **Index** · Version 1.1 · December 2026 · Part of [Toolkit for Hospitality](README.md)
 
 **An AI assistant = a language model + a harness.** The model is the engine. The harness is everything around it that keeps it working for you, in your hotel, by your rules. This toolkit gives you the harness as files, and its setup guides walk you through installing it.
 
@@ -12,14 +12,15 @@ Layer: **Index** · Version 1.0 · December 2026 · Part of [Toolkit for Hospita
 | --- | --- | --- | --- | --- |
 | **1. Instructions** | Who the assistant is, who it works for, its rules, and where to find things | assistant.md + your onboarding profile | Project instructions | The AI writes it; you paste it |
 | **2. Knowledge** | The facts it works from, and which sources it may trust | foundation.md, sources.md, my-sources.md, your own files | Project knowledge | The AI prepares the files; you upload them |
-| **3. Methods** | Step-by-step ways to do recurring tasks | skills (brand-ppt-template) | Customize > Skills | The AI packages the skill; you upload it |
+| **3. Methods** | Step-by-step ways to do recurring tasks | skills (brand-ppt-template, security-check) | Customize > Skills | The AI packages the skill; you upload it |
 | **4. Tools** | What it can use: the web, file creation, your apps | Listed in assistant.md, section 9 | Web search, file creation, connectors | You switch them on; the AI tells you which |
 | **5. Runtime** | Memory, permissions, and how it keeps improving | setup/claude.md, layer 5 | Project memory, tool permissions | The platform runs it; you check the settings |
 
-## Two things that make the difference
+## Three things that make the difference
 
 1. **A file is not part of the harness until an instruction says when to use it.** Uploading foundation.md does little on its own. The routing table in assistant.md (section 8) tells the assistant which file to read for which task, and which one wins when they disagree.
-2. **Platforms differ.** Skills are Claude's format. In other tools, the same file is read as a plain document and is never loaded on its own. Instructions and knowledge work everywhere; the other layers depend on the tool.
+2. **Security rules belong in the instructions.** A knowledge file is read when a task needs it; a rule in the job description applies to every message. That is why the security rules sit in assistant.md §5, while the hotel's own procedures for outages and breaches sit in foundation.md. What the toolkit does and does not do on security: [SECURITY.md](SECURITY.md).
+3. **Platforms differ.** Skills are Claude's format. In other tools, the same file is read as a plain document and is never loaded on its own. Instructions and knowledge work everywhere; the other layers depend on the tool.
 
 ## What each tool supports in this toolkit
 
@@ -49,6 +50,9 @@ Every file starts with a line giving its layer and version, so you (and your AI)
 | [general-assistant/sources.md](general-assistant/sources.md) | Knowledge | Which sources the assistant may use, and how to cite them | The AI, whenever it uses a fact from outside |
 | my-sources.md (yours, created at setup) | Knowledge | The sources you trust | The AI, together with sources.md |
 | [general-assistant/skills/brand-ppt-template/](general-assistant/skills/brand-ppt-template/SKILL.md) | Methods | Skill: a reusable presentation template in your brand (SKILL.md, brand-brief.md, examples/hotel-demo.md) | The AI, when you ask for a template, a branded deck or a recurring report |
+| [general-assistant/skills/security-check/](general-assistant/skills/security-check/SKILL.md) | Methods | Skill: mode A checks a skill or file before you install it; mode B is the monthly security watch | The AI, before you install anything from someone else, and once a month |
 | [general-assistant/README.md](general-assistant/README.md) | — | Short guide to the General Assistant folder | You |
 | [departments/README.md](departments/README.md) | — | Plan for department assistants | You |
 | [README.md](README.md) | — | What the toolkit is, and how to start | You, on your first visit |
+| [SECURITY.md](SECURITY.md) | — | What the toolkit does and does not do on security, who to contact, how to report a problem | You, before you start, and if something goes wrong |
+| [CHANGELOG.md](CHANGELOG.md) | — | What changed in each release, and what to update | You and the AI, at each update |
